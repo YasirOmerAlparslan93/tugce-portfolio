@@ -457,7 +457,7 @@ body.dt img,body.dt video,body.dt .gi,body.dt .pimg,body.dt .photo .img,body.dt 
       <label data-i="f_orgurl"></label><input name="u" type="url" maxlength="200" placeholder="https://" dir="ltr">
       <label data-i="f_type"></label><select name="t" id="ftype"></select>
       <label data-i="f_msg"></label><textarea name="m" required maxlength="1500"></textarea>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button class="btn p" data-i="f_send"></button><a class="btn g" href="#contact" id="fmail">✉ <span data-i="f_mailbtn"></span></a><a class="btn g wa" href="#contact" data-wa="2" id="fwa">💬 WhatsApp</a></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button class="btn p" data-i="f_send" id="fsend"></button><a class="btn g" href="#contact" id="fmail">✉ <span data-i="f_mailbtn"></span></a><a class="btn g wa" href="#contact" data-wa="2" id="fwa">💬 WhatsApp</a></div>
       <div class="out" id="out"></div>
     </form>
   </div>
@@ -662,10 +662,12 @@ function render(){
  [["in","LinkedIn","linkedin"],["◎","Instagram","instagram"],["f","Facebook","facebook"],["▶","YouTube","youtube"]].forEach(([i,n,k])=>{if(!S.hideLink[k])lk.push([i,n,safeURL(D.links[k])])});
  (D.contacts||[]).forEach(c=>{if(c&&c.n)lk.push([c.i||"🔗",c.n,safeURL(c.u)])});
  $("#soc").innerHTML=`<h3 class="nm" style="margin-bottom:14px">${TL}${esc(tx(D.name))}</h3>`+lk.map(([i,n,u])=>u==="wa"?`<a href="#contact" data-wa="1" class="wa"><b class="tag" style="margin:0">${i}</b><span>${esc(n)}</span></a>`:u?`<a href="${u}" target="_blank" rel="noopener"><b class="tag" style="margin:0">${i}</b><span dir="ltr">${esc(n)}</span></a>`:`<a><b class="tag" style="margin:0">${i}</b><span dir="ltr">${esc(n)}</span> ${todo()}</a>`).join("");
- $("#foot").innerHTML=`<button type="button" class="tlogo sm admkey" id="admkey" aria-label="${t.admkey}"></button>`+esc(`© ${new Date().getFullYear()} ${tx(D.name)} — ${t.foot}`);$("#foot").insertAdjacentHTML("beforeend",` <small class="ver">v5.4 · 2026-12-05</small>`);
+ $("#foot").innerHTML=`<button type="button" class="tlogo sm admkey" id="admkey" aria-label="${t.admkey}"></button>`+esc(`© ${new Date().getFullYear()} ${tx(D.name)} — ${t.foot}`);$("#foot").insertAdjacentHTML("beforeend",` <small class="ver">v5.5 · 2026-12-05</small>`);
  const C=CR[L];$("#rib").innerHTML=`<span>${C.by}</span> <i class="ykico" aria-hidden="true"></i><b>YAKOTIN GROUP</b> <i>· AI, Software, Automation & Robotic Engineering Solutions</i>`;
  $("#credit").innerHTML=`<div class="ykcard"><div class="ykanim" role="img" aria-label="YAKOTIN GROUP"></div><div class="yktxt"><small class="ykby">${C.by} · ${C.dev}</small><b class="ykname">YAKOTIN GROUP</b><span class="yksol" dir="ltr">AI, Software, Automation &amp; Robotic Engineering Solutions</span><i class="ykline"></i><strong class="ykfd">${C.fn}</strong><span class="ykfr">${C.fr}</span></div></div>`;
  $("#cvbtn").textContent="📄 "+CVT[L].req;$("#cvbtn").style.display=S.showCV===false?"none":"";
+ /* v5.5: admin chooses which form buttons appear (Send / E-mail / WhatsApp); all off = form hidden */
+ {const on={fsend:S.fSend!==false,fmail:S.fMail!==false,fwa:S.fWA!==false};for(const k in on)$("#"+k).style.display=on[k]?"":"none";$("#form").style.display=(on.fsend||on.fmail||on.fwa)?"":"none"}
  SECS.forEach(id=>{const el=document.getElementById(id);if(el)el.style.display=S.hideSec[id]?"none":"";const a=document.querySelector(`#links a[href="#${id}"]`);if(a)a.style.display=S.hideSec[id]?"none":""});
  $("#pimg").style.backgroundImage=`url(${HERO}),radial-gradient(circle at 50% 32%,color-mix(in srgb,var(--a2) 38%,var(--bg2)) 0,var(--bg2) 62%,var(--bg) 100%)`;
  const vr=$("#vref");if(vr)vr.hidden=!(D.models[curModel]&&D.models[curModel].v);
@@ -729,6 +731,7 @@ function formMsg(show){const f=$("#form"),t=T[L],out=$("#out"),v=k=>f[k].value.t
  return{n,em,ro,og,ou,m,ty,msg,subj:`${ty} — ${n} (${og})`}}
 const mailURL=x=>`mailto:${encodeURIComponent(D.links.email)}?subject=${encodeURIComponent(x.subj)}&body=${encodeURIComponent(x.msg+"\n\n— "+location.href.split("#")[0])}`;
 $("#form").onsubmit=async e=>{e.preventDefault();const t=T[L],out=$("#out");
+ if(S.fSend===false)return;/* v5.5: Send button turned off in admin */
  if(Date.now()-lastSend<15000)return;const x=formMsg(true);if(!x)return;lastSend=Date.now();
  const cf=D.contactForm||{};
  if(cf.key){out.style.display="block";out.textContent="⏳";
@@ -823,7 +826,7 @@ function init3D(){
 }
 /* ============ SETTINGS + ADMIN ============ */
 const DEFAULT=JSON.parse(JSON.stringify(D));
-const SDEF={showPhone:false,showEmail:true,showWA:true,showIdCard:true,showCV:true,hideSec:{},hideLink:{},admins:[]};
+const SDEF={showPhone:false,showEmail:true,showWA:true,showIdCard:true,showCV:true,fSend:true,fMail:true,fWA:true,hideSec:{},hideLink:{},admins:[]};
 let S=JSON.parse(JSON.stringify(SDEF));
 const SECS=["about","studio","journey","companies","work","research","skills","media","thought","services","contact"];
 const decWA=()=>{try{return atob(D.links.waEnc||"").split("").reverse().join("")}catch(_){return""}};
@@ -955,9 +958,9 @@ ar:{tabs:["الإظهار","البيانات","الوسائط","متقدم","CV"
 en:{tabs:["Visibility","Profile","Media","Advanced","CV","Content","Security","🚀 GitHub"],ghNote:"So everyone sees your edits, the content (content.json) and any media you upload are written straight into your GitHub repo; GitHub Pages republishes the site in 1–2 minutes. The token is never in the code: it stays in this tab only and is erased on sign-out.",ghOwner:"GitHub username",ghRepo:"Repository name",ghBranch:"Branch",ghTok:"Access token (fine-grained)",ghTokSet:"stored for this session",ghTest:"Test connection",ghForget:"Forget token",ghPub:"Publish to GitHub",ghWorking:"Writing to GitHub…",ghDone:"Published. The site updates within 1–2 minutes.",ghWatch:"Watch progress",ghNeed:"Username, repository and token are required.",ghOk:"Connected with write access",ghNoWrite:"This token cannot write to the repo (Contents: Read and write).",ghBad:"Token is invalid or expired.",ghNotFound:"Repository not found, or the token cannot reach it.",ghConflict:"Temporary conflict — try again in a few seconds.",ghPrivate:"Free GitHub Pages needs a Public repository.",ghForgot:"Token removed from this tab.",ghAfter:"visible 1–2 min after publishing",ghHowH:"How it works",ghHow:["Once: enter username, repository and token, then press “Test connection”.","Make your changes in the other tabs.","Press “🚀 Publish to GitHub” (or the 🚀 button at the bottom).","After 1–2 minutes, refresh the public site."]}};
 for(const l in AT6)Object.assign(AT[l],AT6[l]);
 /* v5.4: contact-form delivery (Web3Forms) */
-const AT7={tr:{cfH:"İletişim formu → e-postanız",cfKey:"Web3Forms erişim anahtarı",cfNote:"web3forms.com'da e-postanızı yazın; gelen anahtarı buraya yapıştırıp Kaydet/Yayınla'ya basın. Böylece formdaki her mesaj tüm alanlarıyla doğrudan e-postanıza gelir (ücretsiz)."},
-ar:{cfH:"نموذج التواصل ← بريدك",cfKey:"مفتاح Web3Forms",cfNote:"اكتب بريدك في web3forms.com، ثم الصق المفتاح الذي يصلك هنا واضغط حفظ/نشر. بعدها تصل كل رسالة من النموذج بكل حقولها إلى بريدك مباشرة (مجاناً)."},
-en:{cfH:"Contact form → your inbox",cfKey:"Web3Forms access key",cfNote:"Enter your e-mail at web3forms.com, paste the key you receive here, then Save/Publish. Every form message then arrives in your inbox with all fields (free)."}};
+const AT7={tr:{fBtnH:"İletişim formu butonları",fSendL:"📨 Gönder (otomatik e-posta)",fMailL:"✉ E-posta ile",fWAL:"💬 WhatsApp ile",fBtnNote:"Kapattığınız buton sitede görünmez. Üçü de kapalıysa form tamamen gizlenir. Kaydet / Yayınla ile kalıcı olur.",cfH:"İletişim formu → e-postanız",cfKey:"Web3Forms erişim anahtarı",cfNote:"web3forms.com'da e-postanızı yazın; gelen anahtarı buraya yapıştırıp Kaydet/Yayınla'ya basın. Böylece formdaki her mesaj tüm alanlarıyla doğrudan e-postanıza gelir (ücretsiz)."},
+ar:{fBtnH:"أزرار نموذج التواصل",fSendL:"📨 إرسال (بريد تلقائي)",fMailL:"✉ عبر البريد",fWAL:"💬 عبر واتساب",fBtnNote:"الزر الذي تطفئه يختفي من الموقع. إن أُطفئت الثلاثة يُخفى النموذج كاملاً. يثبت التغيير بالحفظ / النشر.",cfH:"نموذج التواصل ← بريدك",cfKey:"مفتاح Web3Forms",cfNote:"اكتب بريدك في web3forms.com، ثم الصق المفتاح الذي يصلك هنا واضغط حفظ/نشر. بعدها تصل كل رسالة من النموذج بكل حقولها إلى بريدك مباشرة (مجاناً)."},
+en:{fBtnH:"Contact form buttons",fSendL:"📨 Send (automatic e-mail)",fMailL:"✉ By e-mail",fWAL:"💬 Via WhatsApp",fBtnNote:"A button you switch off disappears from the site. With all three off, the form is hidden. Save / Publish to keep it.",cfH:"Contact form → your inbox",cfKey:"Web3Forms access key",cfNote:"Enter your e-mail at web3forms.com, paste the key you receive here, then Save/Publish. Every form message then arrives in your inbox with all fields (free)."}};
 for(const l in AT7)Object.assign(AT[l],AT7[l]);
 let tab=0;
 const tg=(k,on,lab)=>`<label class="sw"><input type="checkbox" data-set="${k}" ${on?"checked":""}><span></span>${esc(lab)}</label>`;
@@ -966,6 +969,7 @@ function renderAdmin(){
  const A=AT[L],t=T[L];let h=`<div class="ah"><b>⚙ ${A.title}</b><span class="ahb"><button class="btn-s alo js-logout" title="${A.logout}">⎋ ${A.logout}</button><button class="btn-s" id="axc">✕</button></span></div><div class="amode">${A.mode[MODE]}</div><div class="atabs">${A.tabs.map((x,i)=>`<button class="btn-s ${i===tab?"on":""}" data-atab="${i}">${x}</button>`).join("")}</div><div class="abody">`;
  if(tab===0){
   h+=tg("showPhone",S.showPhone,A.showPhone)+tg("showEmail",S.showEmail,A.showEmail)+tg("showWA",S.showWA,A.showWA)+tg("showIdCard",S.showIdCard,A.showId)+tg("showCV",S.showCV!==false,A.showCV);
+  h+=`<h5>${A.fBtnH}</h5>`+tg("fSend",S.fSend!==false,A.fSendL)+tg("fMail",S.fMail!==false,A.fMailL)+tg("fWA",S.fWA!==false,A.fWAL)+`<p class="anote" style="font-size:12px;color:var(--mu);margin:4px 0 8px">${A.fBtnNote}</p>`;/* v5.5 */
   h+=`<h5>${A.sections}</h5>`+SECS.map((id,i)=>tg("sec:"+id,!S.hideSec[id],(t.nav[IDS.indexOf(id)]||{skills:t.s_sk,media:t.s_media}[id]||id))).join("");
   h+=`<h5>${A.links}</h5>`+[["linkedin","LinkedIn"],["instagram","Instagram"],["facebook","Facebook"],["youtube","YouTube"],["mirWeb","MİR Ar-Ge"],["smartmak","Smartest Makina"]].map(([k,n])=>tg("link:"+k,!S.hideLink[k],n)).join("");
  }else if(tab===1){
