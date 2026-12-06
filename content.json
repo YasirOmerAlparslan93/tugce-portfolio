@@ -1306,8 +1306,7 @@
      "tr": "Mir Ar-Ge üretim tesisi",
      "ar": "منشأة الإنتاج في Mir Ar-Ge",
      "en": "Mir R&D production facility"
-    },
-    "hide": true
+    }
    },
    {
     "type": "video",
@@ -1317,8 +1316,7 @@
      "tr": "Mir Ar-Ge atölyesi",
      "ar": "ورشة Mir Ar-Ge",
      "en": "Mir R&D workshop"
-    },
-    "hide": false
+    }
    },
    {
     "type": "video",
@@ -1663,16 +1661,11 @@
   "showWA": true,
   "showIdCard": true,
   "showCV": true,
-  "fSend": false,
+  "fSend": true,
   "fMail": false,
   "fWA": true,
-  "hideSec": {
-   "contact": false
-  },
-  "hideLink": {
-   "mirWeb": false,
-   "smartmak": false
-  },
+  "hideSec": {},
+  "hideLink": {},
   "admins": [],
   "gh": {
    "owner": "YasirOmerAlparslan93",
@@ -1680,5 +1673,5 @@
    "branch": "main"
   }
  },
- "updated": "2026-12-06T05:49:11.210Z"
+ "updated": "2026-12-06T07:16:07.961Z"
 }
