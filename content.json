@@ -1,0 +1,1684 @@
+{
+ "ver": "5.3",
+ "data": {
+  "name": {
+   "tr": "Dr. Tuğçe İşgüzar",
+   "ar": "د. توغتشه إيشغوزار",
+   "en": "Dr. Tuğçe İşgüzar"
+  },
+  "mono": "Tİ",
+  "cv": {
+   "location": {
+    "tr": "İstanbul, Türkiye",
+    "ar": "إسطنبول، تركيا",
+    "en": "Istanbul, Türkiye"
+   },
+   "summary": {
+    "tr": "",
+    "ar": "",
+    "en": ""
+   },
+   "languages": {
+    "tr": "",
+    "ar": "",
+    "en": ""
+   },
+   "includePhone": true
+  },
+  "cvReq": {
+   "to": "",
+   "endpoint": "",
+   "key": "",
+   "days": 3
+  },
+  "contactForm": {
+   "endpoint": "https://api.web3forms.com/submit",
+   "key": "ac2cc6f1-709d-4fb7-baee-27be7fb95213"
+  },
+  "langs": [
+   {
+    "n": {
+     "tr": "Türkçe",
+     "ar": "التركية",
+     "en": "Turkish"
+    },
+    "v": 100,
+    "lvl": {
+     "tr": "Ana dil",
+     "ar": "اللغة الأم",
+     "en": "Native"
+    }
+   }
+  ],
+  "contacts": [],
+  "links": {
+   "linkedin": "",
+   "instagram": "",
+   "mir": "https://tr.linkedin.com/company/mir-arge",
+   "smartmak": "https://smartmak-tr.com/",
+   "smDates": "https://smartmak-tr.com/en/machines/dates-processing-equipment",
+   "orcid": "https://orcid.org/0000-0002-6622-5208",
+   "scholar": "https://scholar.google.com/citations?user=5jn4grIAAAAJ",
+   "ytu": "https://tr.linkedin.com/school/y%C4%B1ld%C4%B1z-teknik-%C3%BCniversitesi/",
+   "post1": "https://www.linkedin.com/posts/mir-arge_y%C4%B1ld%C4%B1z-teknik-%C3%BCniversitesi-ve-mi%CC%87r-ara%C5%9Ftirma-activity-7343546174018048000-jWEJ",
+   "post2": "https://tr.linkedin.com/posts/mir-arge_t%C3%BCbi%CC%87tak-2244-sanayi-doktora-program%C4%B1-ve-t%C3%BCbi%CC%87tak-activity-7458049555989876736-csbx",
+   "project": "https://lnkd.in/dDR9pxWZ",
+   "yok": "https://tez.yok.gov.tr/UlusalTezMerkezi/tezSorguSonucYeni.jsp",
+   "email": "tugceisguzar@gmail.com",
+   "waEnc": "OTI5ODUzMjczNTA5",
+   "cv": "",
+   "facebook": "",
+   "youtube": "",
+   "mirWeb": "https://mirarge.com",
+   "ytuWeb": "https://www.yildiz.edu.tr",
+   "iucWeb": "https://www.iuc.edu.tr",
+   "iucIn": "",
+   "karabukWeb": "https://www.karabuk.edu.tr",
+   "karabukIn": "",
+   "anadoluWeb": "https://www.anadolu.edu.tr",
+   "anadoluIn": "",
+   "uludagWeb": "https://www.uludag.edu.tr",
+   "uludagIn": "https://www.linkedin.com/school/bursauludaguniversitesi/",
+   "nkuWeb": "https://www.nku.edu.tr",
+   "nkuIn": "",
+   "tubitakWeb": "https://www.tubitak.gov.tr",
+   "materials": "https://ileri-termoplastik-kompozit.vercel.app/",
+   "yokHome": "https://tez.yok.gov.tr/UlusalTezMerkezi/",
+   "msOpen": "https://acikbilim.yok.gov.tr/handle/20.500.12812/214204"
+  },
+  "rot": {
+   "tr": [
+    "Teknoloji Geliştirme Müdürü · Mir Ar-Ge",
+    "Patentli Buluş Sahibi",
+    "Kompozit Geri Dönüşüm Araştırmacısı",
+    "Öğretim Elemanı · İÜ-Cerrahpaşa",
+    "SolidWorks Tasarım Mühendisi",
+    "3D Baskı & Plastik Parça Tasarımcısı",
+    "Sosyoloji · Excel · Word · PowerPoint"
+   ],
+   "ar": [
+    "مديرة تطوير التكنولوجيا · Mir Ar-Ge",
+    "مخترعة حاصلة على براءة اختراع",
+    "باحثة في إعادة تدوير المواد المركّبة",
+    "عضو هيئة تدريس مساعد · جامعة إسطنبول-جراح باشا",
+    "مهندسة تصميم (SolidWorks)",
+    "مصممة قطع بلاستيكية للطباعة ثلاثية الأبعاد",
+    "علم الاجتماع · Excel · Word · PowerPoint"
+   ],
+   "en": [
+    "Technology Development Manager · Mir R&D",
+    "Patented Inventor",
+    "Composite Recycling Researcher",
+    "Assistant Lecturer · Istanbul University-Cerrahpaşa",
+    "SolidWorks Design Engineer",
+    "3D-Print & Plastic Part Designer",
+    "Sociology · Excel · Word · PowerPoint"
+   ]
+  },
+  "chips": [
+   {
+    "v": "TR 2023/016392",
+    "l": {
+     "tr": "Tescilli patent",
+     "ar": "براءة اختراع مسجّلة",
+     "en": "Registered patent"
+    }
+   },
+   {
+    "v": "2 × 2025",
+    "l": {
+     "tr": "Geri dönüşüm inovasyon ödülü",
+     "ar": "جائزتا ابتكار في إعادة التدوير",
+     "en": "Recycling innovation awards"
+    }
+   },
+   {
+    "v": "2244 + 1001",
+    "l": {
+     "tr": "TÜBİTAK projeleri",
+     "ar": "مشروعا TÜBİTAK",
+     "en": "TÜBİTAK projects"
+    }
+   },
+   {
+    "v": "2019 →",
+    "l": {
+     "tr": "Sanayide tasarım",
+     "ar": "تصميم في الصناعة",
+     "en": "Designing for industry"
+    }
+   }
+  ],
+  "roles": [
+   {
+    "ic": "🧭",
+    "c": "#F4C95D",
+    "t": {
+     "tr": "Teknoloji Geliştirme Müdürü",
+     "ar": "مديرة تطوير التكنولوجيا",
+     "en": "Technology Development Manager"
+    },
+    "d": {
+     "tr": "Mir Ar-Ge'de tasarım mühendisliğinden müdürlüğe: ekipleri, projeleri, planlamayı ve mühendislik raporlarını yönetiyor.",
+     "ar": "في Mir Ar-Ge تدرّجت من مهندسة تصميم إلى مديرة: تقود الفرق والمشاريع والتخطيط والتقارير الهندسية.",
+     "en": "At Mir R&D, from design engineer to manager — leading teams, projects, planning and engineering reports."
+    }
+   },
+   {
+    "ic": "♻️",
+    "c": "#38D9C8",
+    "t": {
+     "tr": "Mucit & Kompozit Araştırmacısı",
+     "ar": "مخترعة وباحثة في المواد المركّبة",
+     "en": "Inventor & Composites Researcher"
+    },
+    "d": {
+     "tr": "İleri termoplastik kompozit atıklarını yeniden değerli malzemeye dönüştüren patentli yöntemin ekip üyesi.",
+     "ar": "ضمن فريق الطريقة الحاصلة على براءة اختراع، والتي تعيد نفايات المواد المركّبة الحرارية المتقدمة إلى مادة ذات قيمة.",
+     "en": "Part of the team behind a patented method that turns advanced thermoplastic composite waste back into valuable material."
+    }
+   },
+   {
+    "ic": "🎓",
+    "c": "#60A5FA",
+    "t": {
+     "tr": "Akademisyen",
+     "ar": "أكاديمية",
+     "en": "Academic"
+    },
+    "d": {
+     "tr": "YTÜ'de sanayi doktorasını tamamladı; İstanbul Üniversitesi-Cerrahpaşa'da öğretim elemanı olarak ders veriyor.",
+     "ar": "أنهت الدكتوراه الصناعية في جامعة يلدز التقنية، وتدرّس في جامعة إسطنبول-جراح باشا.",
+     "en": "Completed an industrial PhD at YTU; teaches at Istanbul University-Cerrahpaşa."
+    }
+   },
+   {
+    "ic": "⚙️",
+    "c": "#FF7A59",
+    "t": {
+     "tr": "SolidWorks Tasarım Mühendisi",
+     "ar": "مهندسة تصميم SolidWorks",
+     "en": "SolidWorks Design Engineer"
+    },
+    "d": {
+     "tr": "Makine mühendisi (Karabük Üniversitesi). Parça, montaj ve teknik resim — gıda makinelerinden Ar-Ge prototiplerine.",
+     "ar": "مهندسة ميكانيك (جامعة كارابوك). قطع وتجميعات ورسومات تنفيذية — من ماكينات الأغذية إلى نماذج البحث والتطوير.",
+     "en": "Mechanical engineer (Karabük University). Parts, assemblies and drawings — from food machinery to R&D prototypes."
+    }
+   },
+   {
+    "ic": "🖨️",
+    "c": "#A78BFA",
+    "t": {
+     "tr": "3D Baskı & Plastik Parçalar",
+     "ar": "الطباعة ثلاثية الأبعاد والقطع البلاستيكية",
+     "en": "3D Printing & Plastic Parts"
+    },
+    "d": {
+     "tr": "3D yazıcılar için plastik parça tasarımı: et kalınlığı, tolerans ve baskı yönü baştan düşünülür.",
+     "ar": "تصميم قطع بلاستيكية للطابعات ثلاثية الأبعاد، مع مراعاة سماكة الجدار والتفاوتات واتجاه الطباعة من البداية.",
+     "en": "Plastic parts designed for 3D printers — wall thickness, tolerances and print orientation planned from day one."
+    }
+   },
+   {
+    "ic": "🧠",
+    "c": "#34D399",
+    "t": {
+     "tr": "Sosyoloji, Yönetim & Kültür",
+     "ar": "علم الاجتماع والإدارة والثقافة",
+     "en": "Sociology, Management & Culture"
+    },
+    "d": {
+     "tr": "Yönetim sosyolojisinde, yönetim yazılımlarında ve yönetim araçlarında ileri düzey deneyim — raporlama araçları ve tüm Office programları dahil. Bunlara edebiyat, sanat ve miras eşlik ediyor; özellikle İslami, Anadolu ve Doğu mirası.",
+     "ar": "خبرة متقدمة في علم الاجتماع الإداري، والبرامج والأدوات الإدارية، ومنها أدوات التقارير وبرامج Office عموماً؛ إضافة إلى الأدب والفن والتراث، خاصة التراث الإسلامي والأناضولي والشرقي.",
+     "en": "Advanced experience in organisational sociology and in management software and tools — reporting tools and the full Office suite included. Alongside: literature, art and heritage, especially the Islamic, Anatolian and Eastern traditions."
+    }
+   }
+  ],
+  "models": [
+   {
+    "k": "lattice",
+    "t": {
+     "tr": "Geri Kazanılmış Kompozit Panel",
+     "ar": "لوح مركّب مُعاد تدويره",
+     "en": "Recycled Composite Panel"
+    },
+    "d": {
+     "tr": "Katmanlı yapı · kafes iç yapı",
+     "ar": "بنية طبقية · بنية داخلية شبكية",
+     "en": "Layered build · lattice core"
+    }
+   },
+   {
+    "k": "gear",
+    "t": {
+     "tr": "Dişli Çark",
+     "ar": "ترس",
+     "en": "Spur Gear"
+    },
+    "d": {
+     "tr": "Güç aktarımı · 24 diş",
+     "ar": "نقل حركة · 24 سناً",
+     "en": "Power transmission · 24 teeth"
+    }
+   },
+   {
+    "k": "bracket",
+    "v": "m-panel",
+    "t": {
+     "tr": "Montaj Braketi",
+     "ar": "كتيفة تثبيت",
+     "en": "Mounting Bracket"
+    },
+    "d": {
+     "tr": "Sac / 3D baskı · delikli",
+     "ar": "صاج / طباعة 3D · بثقوب",
+     "en": "Sheet / 3D print · bolted"
+    }
+   },
+   {
+    "k": "roller",
+    "v": "m-conveyor",
+    "t": {
+     "tr": "Konveyör Ünitesi",
+     "ar": "وحدة سير ناقل",
+     "en": "Conveyor Unit"
+    },
+    "d": {
+     "tr": "Hurma paketleme hattı",
+     "ar": "خط تعبئة التمور",
+     "en": "Date packaging line"
+    }
+   },
+   {
+    "k": "gearbox",
+    "v": "m-gearbox",
+    "t": {
+     "tr": "Şanzıman Mili",
+     "ar": "عمود ناقل الحركة",
+     "en": "Transmission Shaft"
+    },
+    "d": {
+     "tr": "Helis dişliler · rulman · flanş",
+     "ar": "تروس حلزونية · محامل · شفّات",
+     "en": "Helical gears · bearings · flanges"
+    }
+   },
+   {
+    "k": "printer",
+    "v": "m-printer",
+    "t": {
+     "tr": "3D Yazıcı Montajı",
+     "ar": "تجميع طابعة ثلاثية الأبعاد",
+     "en": "3D Printer Assembly"
+    },
+    "d": {
+     "tr": "Gantry · tabla · nozul",
+     "ar": "إطار متحرك · سرير · فوهة",
+     "en": "Gantry · bed · nozzle"
+    }
+   },
+   {
+    "k": "pipe",
+    "v": "m-pipe",
+    "t": {
+     "tr": "Boru Üretim Hattı",
+     "ar": "خط تصنيع الأنابيب",
+     "en": "Pipe Extrusion Line"
+    },
+    "d": {
+     "tr": "Huni · ekstrüder · soğutma · çekici",
+     "ar": "قمع · بثّاقة · تبريد · ساحب",
+     "en": "Hopper · extruder · cooling · haul-off"
+    }
+   }
+  ],
+  "tlCats": {
+   "all": {
+    "tr": "Tümü",
+    "ar": "الكل",
+    "en": "All"
+   },
+   "work": {
+    "tr": "İş",
+    "ar": "العمل",
+    "en": "Work"
+   },
+   "edu": {
+    "tr": "Eğitim",
+    "ar": "التعليم",
+    "en": "Education"
+   },
+   "cert": {
+    "tr": "Belgeler",
+    "ar": "الشهادات",
+    "en": "Certificates"
+   },
+   "award": {
+    "tr": "Ödül & Patent",
+    "ar": "جوائز وبراءات",
+    "en": "Awards & Patent"
+   }
+  },
+  "timeline": [
+   {
+    "cat": "cert",
+    "vid": [
+     "v-drive"
+    ],
+    "when": "B",
+    "t": {
+     "tr": "B Sınıfı Sürücü Belgesi",
+     "ar": "رخصة قيادة من الفئة B",
+     "en": "Class B Driving Licence"
+    },
+    "o": "T.C. · Sürücü Belgesi",
+    "d": {
+     "tr": "Her türlü binek otomobili kullanabilir; üniversiteye her gün kendi aracıyla gidiyor (video kanıtı).",
+     "ar": "تستطيع قيادة أي سيارة ركاب، وتقود يومياً إلى الجامعة بنفسها (الفيديو إثبات).",
+     "en": "Licensed to drive any passenger car; drives herself to campus every day (video proof)."
+    }
+   },
+   {
+    "cat": "edu",
+    "im": [
+     "grad"
+    ],
+    "when": "05 / 2026",
+    "t": {
+     "tr": "Doktora tamamlandı — Dr. unvanı",
+     "ar": "إتمام الدكتوراه — لقب دكتورة",
+     "en": "PhD completed — Dr. title"
+    },
+    "o": "Yıldız Teknik Üniversitesi · Makine Fakültesi",
+    "d": {
+     "tr": "Tez: “İleri Termoplastik Kompozit Malzeme Üretim Atıklarının Geri Kazanımının Malzeme ve Proses Optimizasyonu”. Danışman: Prof. Dr. Ayşegül Akdoğan Eker · Eş danışman: Dr. Mustafa Doğu.",
+     "ar": "الأطروحة: «تحسين المادة والعملية في استرجاع نفايات إنتاج المواد المركّبة الحرارية المتقدمة». المشرفة: أ.د. آيشه غول أكدوغان أكر · المشرف المشارك: د. مصطفى دوغو.",
+     "en": "Thesis: “Material and Process Optimization of Recovering Advanced Thermoplastic Composite Production Waste”. Advisor: Prof. Dr. Ayşegül Akdoğan Eker · Co-advisor: Dr. Mustafa Doğu."
+    }
+   },
+   {
+    "cat": "work",
+    "im": [
+     "uni1"
+    ],
+    "when": "2026 →",
+    "t": {
+     "tr": "Öğretim Elemanı",
+     "ar": "عضو هيئة تدريس مساعد",
+     "en": "Assistant Lecturer"
+    },
+    "o": "İstanbul Üniversitesi-Cerrahpaşa · Teknik Bilimler MYO",
+    "d": {
+     "tr": "Teknik bilimler alanında ders veriyor; sanayi tecrübesini sınıfa taşıyor.",
+     "ar": "تدرّس في مجال العلوم التقنية، وتنقل خبرة الصناعة إلى قاعة الدرس.",
+     "en": "Teaches in technical sciences, bringing industry experience into the classroom."
+    }
+   },
+   {
+    "cat": "award",
+    "when": "2025",
+    "t": {
+     "tr": "RePlast Eurasia 2025 — Birincilik Ödülü",
+     "ar": "RePlast Eurasia 2025 — جائزة المركز الأول",
+     "en": "RePlast Eurasia 2025 — First Prize"
+    },
+    "o": "İnovasyon ve Teknoloji kategorisi",
+    "d": {
+     "tr": "İleri kompozit atıklarının geri kazanımı için geliştirilen yenilikçi ürün ve üretim teknolojisiyle.",
+     "ar": "عن المنتج وتقنية الإنتاج المبتكرة لاسترجاع نفايات المواد المركّبة المتقدمة.",
+     "en": "For the innovative product and production technology recovering advanced composite waste."
+    }
+   },
+   {
+    "cat": "award",
+    "im": [
+     "trophy"
+    ],
+    "when": "2025",
+    "t": {
+     "tr": "PAGÇEV Geri Dönüşüm İnovasyon ve Teknoloji Ödülü",
+     "ar": "جائزة PAGÇEV للابتكار والتكنولوجيا في إعادة التدوير",
+     "en": "PAGÇEV Recycling Innovation & Technology Award"
+    },
+    "o": "PAGÇEV · 2025",
+    "d": {
+     "tr": "Çalışmanın özgünlüğünü taçlandıran ikinci ödül.",
+     "ar": "الجائزة الثانية التي توّجت أصالة العمل.",
+     "en": "A second award recognising the originality of the work."
+    }
+   },
+   {
+    "cat": "award",
+    "im": [
+     "trophy"
+    ],
+    "when": "Patent",
+    "t": {
+     "tr": "Patent Tescili — TR2023016392A2",
+     "ar": "تسجيل براءة اختراع — TR2023016392A2",
+     "en": "Patent Registered — TR2023016392A2"
+    },
+    "o": "Mir Ar-Ge × YTÜ",
+    "d": {
+     "tr": "Doktora kapsamında geliştirilen yöntem ve malzeme için.",
+     "ar": "للطريقة والمادة اللتين طُوّرتا ضمن الدكتوراه.",
+     "en": "For the method and material developed within the PhD."
+    }
+   },
+   {
+    "cat": "edu",
+    "when": "2021/22 – 2026",
+    "t": {
+     "tr": "Sanayi Doktorası — TÜBİTAK 2244",
+     "ar": "دكتوراه صناعية — TÜBİTAK 2244",
+     "en": "Industrial PhD — TÜBİTAK 2244"
+    },
+    "o": "YTÜ × Mir Ar-Ge · 118C073 (BİDEB 2244) · 122M989 (ARDEB 1001)",
+    "d": {
+     "tr": "Üniversite–sanayi iş birliğiyle yürütülen doktora: araştırma doğrudan üretimdeki atık problemine çözüm.",
+     "ar": "دكتوراه بشراكة جامعة–صناعة: بحث يقدّم حلاً مباشراً لمشكلة النفايات في الإنتاج.",
+     "en": "A university–industry PhD: research that directly solves a production-waste problem."
+    }
+   },
+   {
+    "cat": "work",
+    "im": [
+     "mirOffice",
+     "mirMeet"
+    ],
+    "when": "2020 →",
+    "t": {
+     "tr": "Tasarım Mühendisi → Takım Lideri → Bölüm Başkanı → Teknoloji Geliştirme Müdürü",
+     "ar": "مهندسة تصميم ← قائدة فريق ← رئيسة قسم ← مديرة تطوير التكنولوجيا",
+     "en": "Design Engineer → Team Lead → Head of Department → Technology Development Manager"
+    },
+    "o": "MİR Araştırma ve Geliştirme A.Ş. · YTÜ Teknopark",
+    "d": {
+     "tr": "SolidWorks tasarımıyla başladı; bugün ekipleri ve projeleri yönetiyor, planlama ve mühendislik raporlarını yürütüyor ve araştırmacı olarak çalışıyor. Odak: SolidWorks, 3D baskı, plastik ve kompozit.",
+     "ar": "بدأت بتصميم SolidWorks؛ واليوم تدير الفرق والمشاريع والتخطيط والتقارير الهندسية، وتعمل باحثة في الوقت نفسه. التركيز: SolidWorks، الطباعة 3D، البلاستيك والمواد المركّبة.",
+     "en": "Started in SolidWorks design; today leads teams and projects, planning and engineering reports, while working as a researcher. Focus: SolidWorks, 3D printing, plastics and composites."
+    }
+   },
+   {
+    "cat": "work",
+    "im": [
+     "sm1",
+     "sm2"
+    ],
+    "vid": [
+     "m-conveyor"
+    ],
+    "lk": [
+     {
+      "tr": "Üretimine katkı verdiği makineler",
+      "ar": "مكائن شاركت في صناعتها",
+      "en": "Machines she helped build"
+     },
+     "smDates"
+    ],
+    "when": "2019 – 2020",
+    "t": {
+     "tr": "SolidWorks Tasarım Mühendisi",
+     "ar": "مهندسة تصميم SolidWorks",
+     "en": "SolidWorks Design Engineer"
+    },
+    "o": "Smartest Makina · İstanbul",
+    "d": {
+     "tr": "Hurma ve gıda işleme/paketleme makineleri için parça, montaj ve teknik resim tasarımı. 2019 TÜYAP Ambalaj Fuarı'nda Smartest Makina standında yer aldı.",
+     "ar": "تصميم القطع والتجميعات والرسومات التنفيذية لماكينات معالجة وتعبئة التمور والأغذية، والمشاركة مع الشركة في معرض التغليف (Ambalaj) في توياب 2019.",
+     "en": "Parts, assemblies and drawings for date and food processing & packaging machines; represented Smartest Makina at the 2019 TÜYAP Packaging Fair."
+    }
+   },
+   {
+    "cat": "edu",
+    "when": "…",
+    "t": {
+     "tr": "Sosyoloji Lisansı",
+     "ar": "بكالوريوس علم الاجتماع",
+     "en": "BA Sociology"
+    },
+    "o": "Anadolu Üniversitesi · Açıköğretim · Eskişehir",
+    "d": {
+     "tr": "Son sınıf; toplum, iş ve insan davranışı.",
+     "ar": "السنة الأخيرة؛ المجتمع والعمل والسلوك الإنساني.",
+     "en": "Final year — society, work and human behaviour."
+    }
+   },
+   {
+    "cat": "edu",
+    "when": "2019",
+    "t": {
+     "tr": "Yüksek Lisans — Makine Mühendisliği",
+     "ar": "ماجستير — الهندسة الميكانيكية",
+     "en": "MSc — Mechanical Engineering"
+    },
+    "o": "İstanbul Üniversitesi-Cerrahpaşa · Lisansüstü Eğitim Enstitüsü",
+    "d": {
+     "tr": "Tez: “Kompozit Köşe Bağlantılarının Mukavemetinin Arttırılması”. Danışman: Dr. Öğr. Üyesi Lütfi Emir Sakman.",
+     "ar": "الرسالة: «زيادة متانة الوصلات الزاوية في المواد المركّبة». المشرف: د. لطفي أمير سكمان.",
+     "en": "Thesis: “Improving the Strength of Composite Corner Joints”. Advisor: Asst. Prof. Dr. Lütfi Emir Sakman."
+    }
+   },
+   {
+    "cat": "edu",
+    "when": "2015",
+    "t": {
+     "tr": "Makine Mühendisliği Lisansı",
+     "ar": "بكالوريوس الهندسة الميكانيكية",
+     "en": "BSc Mechanical Engineering"
+    },
+    "o": "Karabük Üniversitesi",
+    "d": {
+     "tr": "Tasarım, imalat ve mekanik temeller.",
+     "ar": "أسس التصميم والتصنيع والميكانيك.",
+     "en": "Foundations in design, manufacturing and mechanics."
+    }
+   }
+  ],
+  "companies": {
+   "worked": {
+    "t": {
+     "tr": "Çalıştığı Kurumlar",
+     "ar": "جهات عملت بها",
+     "en": "Worked With"
+    },
+    "items": [
+     {
+      "n": "MİR Ar-Ge A.Ş.",
+      "w": "mirWeb",
+      "li": "mir",
+      "r": {
+       "tr": "Teknoloji Geliştirme Müdürü · 2020 →",
+       "ar": "مديرة تطوير التكنولوجيا · 2020 ←",
+       "en": "Technology Development Manager · 2020 →"
+      }
+     },
+     {
+      "n": "İÜ-Cerrahpaşa",
+      "w": "iucWeb",
+      "li": "iucIn",
+      "r": {
+       "tr": "Öğretim Elemanı · TBMYO",
+       "ar": "عضو هيئة تدريس مساعد · مدرسة العلوم التقنية",
+       "en": "Assistant Lecturer · Technical Sciences VS"
+      }
+     },
+     {
+      "n": "Smartest Makina",
+      "w": "smartmak",
+      "r": {
+       "tr": "Tasarım Mühendisi · 2019–2020",
+       "ar": "مهندسة تصميم · 2019–2020",
+       "en": "Design Engineer · 2019–2020"
+      }
+     }
+    ]
+   },
+   "edu": {
+    "t": {
+     "tr": "Eğitim Aldığı Kurumlar",
+     "ar": "جهات الدراسة",
+     "en": "Education"
+    },
+    "items": [
+     {
+      "n": "Yıldız Teknik Üniversitesi",
+      "w": "ytuWeb",
+      "li": "ytu",
+      "r": {
+       "tr": "Doktora · Makine",
+       "ar": "دكتوراه · ميكانيك",
+       "en": "PhD · Mechanical"
+      }
+     },
+     {
+      "n": "İÜ-Cerrahpaşa",
+      "w": "iucWeb",
+      "li": "iucIn",
+      "r": {
+       "tr": "Yüksek Lisans · Makine · 2019",
+       "ar": "ماجستير · هندسة ميكانيكية · 2019",
+       "en": "MSc · Mechanical · 2019"
+      }
+     },
+     {
+      "n": "Karabük Üniversitesi",
+      "w": "karabukWeb",
+      "li": "karabukIn",
+      "r": {
+       "tr": "Lisans · Makine Müh. · 2015",
+       "ar": "بكالوريوس هندسة ميكانيكية · 2015",
+       "en": "BSc Mechanical Eng. · 2015"
+      }
+     },
+     {
+      "n": "Anadolu Üniversitesi",
+      "w": "anadoluWeb",
+      "li": "anadoluIn",
+      "r": {
+       "tr": "Sosyoloji · son sınıf",
+       "ar": "علم الاجتماع · السنة الأخيرة",
+       "en": "Sociology · final year"
+      }
+     }
+    ]
+   },
+   "partners": {
+    "t": {
+     "tr": "Proje Paydaşları",
+     "ar": "شركاء المشاريع",
+     "en": "Project Partners"
+    },
+    "items": [
+     {
+      "n": "TÜBİTAK",
+      "w": "tubitakWeb",
+      "r": {
+       "tr": "BİDEB 2244 · ARDEB 1001",
+       "ar": "BİDEB 2244 · ARDEB 1001",
+       "en": "BİDEB 2244 · ARDEB 1001"
+      }
+     },
+     {
+      "n": "Uludağ Üniversitesi",
+      "w": "uludagWeb",
+      "li": "uludagIn",
+      "r": {
+       "tr": "Akademik iş birliği",
+       "ar": "تعاون أكاديمي",
+       "en": "Academic collaboration"
+      }
+     },
+     {
+      "n": "Namık Kemal Üniversitesi",
+      "w": "nkuWeb",
+      "li": "nkuIn",
+      "r": {
+       "tr": "Akademik iş birliği",
+       "ar": "تعاون أكاديمي",
+       "en": "Academic collaboration"
+      }
+     }
+    ]
+   }
+  },
+  "pCats": {
+   "all": {
+    "tr": "Tümü",
+    "ar": "الكل",
+    "en": "All"
+   },
+   "rd": {
+    "tr": "Ar-Ge & Patent",
+    "ar": "بحث وتطوير وبراءة",
+    "en": "R&D & Patent"
+   },
+   "mech": {
+    "tr": "Makine Tasarımı",
+    "ar": "تصميم الماكينات",
+    "en": "Machine Design"
+   },
+   "print": {
+    "tr": "3D Baskı",
+    "ar": "طباعة 3D",
+    "en": "3D Printing"
+   },
+   "soc": {
+    "tr": "Eğitim & Sosyoloji",
+    "ar": "تدريس واجتماع",
+    "en": "Teaching & Sociology"
+   }
+  },
+  "projects": [
+   {
+    "cat": "rd",
+    "im": "oto",
+    "m": "materials",
+    "ln": [
+     [
+      {
+       "tr": "Üretilen malzemeleri incele",
+       "ar": "اضغط لتتابع المواد المنتجة",
+       "en": "Explore the produced materials"
+      },
+      "materials"
+     ]
+    ],
+    "ic": "♻️",
+    "c": "#38D9C8",
+    "t": {
+     "tr": "İleri Kompozit Atıklarından Yeni Malzeme",
+     "ar": "مادة جديدة من نفايات المواد المركّبة المتقدمة",
+     "en": "New Material from Advanced Composite Waste"
+    },
+    "tags": [
+     "Patent TR2023016392A2",
+     "RePlast 2025 🥇",
+     "PAGÇEV 2025"
+    ],
+    "p": {
+     "tr": "Havacılık ve sanayide kullanılan ileri termoplastik kompozitlerin üretim atıkları değerli ama çöpe gidiyor.",
+     "ar": "نفايات إنتاج المواد المركّبة الحرارية المتقدمة المستخدمة في الطيران والصناعة ثمينة، لكنها تُرمى.",
+     "en": "Production waste from advanced thermoplastic composites used in aerospace and industry is valuable — yet it ends up as scrap."
+    },
+    "s": {
+     "tr": "Atıkları yeniden işleyen özgün bir malzeme ve proses; malzeme ve üretim parametreleri optimize edildi.",
+     "ar": "مادة وعملية أصيلتان لإعادة معالجة النفايات، مع تحسين خصائص المادة ومعاملات الإنتاج.",
+     "en": "An original material and process to reprocess the waste, with material and production parameters optimised."
+    },
+    "r": {
+     "tr": "Tescilli patent, RePlast Eurasia 2025 “İnovasyon ve Teknoloji” birincilik ödülü ve 2025 PAGÇEV ödülü.",
+     "ar": "براءة اختراع مسجّلة، والمركز الأول في RePlast Eurasia 2025 (فئة الابتكار والتكنولوجيا)، وجائزة PAGÇEV 2025.",
+     "en": "A registered patent, first prize at RePlast Eurasia 2025 (Innovation & Technology) and the 2025 PAGÇEV award."
+    },
+    "a": "project"
+   },
+   {
+    "cat": "rd",
+    "ic": "🔬",
+    "c": "#60A5FA",
+    "t": {
+     "tr": "TÜBİTAK 2244 + 1001 Ortak Projeleri",
+     "ar": "مشروعا TÜBİTAK 2244 و1001 المشتركان",
+     "en": "TÜBİTAK 2244 + 1001 Joint Projects"
+    },
+    "tags": [
+     "118C073",
+     "122M989",
+     "YTÜ × Mir Ar-Ge"
+    ],
+    "p": {
+     "tr": "Sanayinin Ar-Ge ihtiyacını akademik derinlikle çözmek.",
+     "ar": "حل حاجة البحث والتطوير لدى الصناعة بعمق أكاديمي.",
+     "en": "Solving an industrial R&D need with academic depth."
+    },
+    "s": {
+     "tr": "YTÜ Makine Fakültesi ve Mir Ar-Ge ekibiyle; Uludağ ve Namık Kemal üniversitelerinden akademisyenlerin katkısıyla.",
+     "ar": "مع كلية الهندسة الميكانيكية في يلدز وفريق Mir Ar-Ge، وبمساهمة أكاديميين من جامعتي أولوداغ ونامق كمال.",
+     "en": "With YTU's Faculty of Mechanical Engineering and the Mir R&D team, plus academics from Uludağ and Namık Kemal universities."
+    },
+    "r": {
+     "tr": "Doktora tezi, patent ve iki ödül.",
+     "ar": "أطروحة دكتوراه، وبراءة اختراع، وجائزتان.",
+     "en": "A PhD thesis, a patent and two awards."
+    },
+    "a": "post1"
+   },
+   {
+    "cat": "mech",
+    "im": "mir2",
+    "ic": "🛠️",
+    "c": "#F4C95D",
+    "t": {
+     "tr": "Mir Ar-Ge Tasarım & Mühendislik Projeleri",
+     "ar": "مشاريع التصميم والهندسة في Mir Ar-Ge",
+     "en": "Mir R&D Design & Engineering Projects"
+    },
+    "tags": [
+     "SolidWorks",
+     "Composites",
+     "Reporting"
+    ],
+    "p": {
+     "tr": "Müşteri projelerinde fikirden prototipe hızlı ve güvenilir geçiş.",
+     "ar": "انتقال سريع وموثوق من الفكرة إلى النموذج في مشاريع العملاء.",
+     "en": "Fast, reliable idea-to-prototype for client projects."
+    },
+    "s": {
+     "tr": "Tasarım, planlama, ekip yönetimi ve mühendislik raporlaması.",
+     "ar": "تصميم وتخطيط وإدارة فريق وتقارير هندسية.",
+     "en": "Design, planning, team leadership and engineering reporting."
+    },
+    "r": {
+     "tr": "Yayınlanmasına izin verilen örnek projeler, talep üzerine özel e-posta ile paylaşılır.",
+     "ar": "تُرسَل المشاريع النموذجية المسموح بنشرها عبر البريد الإلكتروني الخاص عند الطلب.",
+     "en": "Sample projects cleared for publication are shared by private email on request."
+    }
+   },
+   {
+    "cat": "mech",
+    "im": "sm1",
+    "ic": "🌴",
+    "c": "#FF7A59",
+    "t": {
+     "tr": "Hurma İşleme & Paketleme Makineleri",
+     "ar": "ماكينات معالجة وتعبئة التمور",
+     "en": "Date Processing & Packing Machines"
+    },
+    "tags": [
+     "SolidWorks",
+     "Assembly",
+     "Sheet Metal"
+    ],
+    "p": {
+     "tr": "Hurmaların zarar görmeden taşınması, ayıklanması ve paketlenmesi.",
+     "ar": "نقل التمور وفرزها وتعبئتها دون إتلافها.",
+     "en": "Moving, sorting and packing dates without damaging them."
+    },
+    "s": {
+     "tr": "Smartest Makina'da konveyör, besleme ve paketleme modüllerinin parça–montaj tasarımı ve teknik resimleri.",
+     "ar": "في Smartest Makina: تصميم قطع وتجميعات وحدات السير والتغذية والتعبئة ورسوماتها التنفيذية.",
+     "en": "At Smartest Makina: part/assembly design and drawings for conveyor, feeding and packing modules."
+    },
+    "r": {
+     "tr": "Üretime hazır çizimler (2019–2020).",
+     "ar": "رسومات جاهزة للإنتاج (2019–2020).",
+     "en": "Production-ready drawings (2019–2020)."
+    }
+   },
+   {
+    "cat": "print",
+    "im": "motor",
+    "ic": "🖨️",
+    "c": "#A78BFA",
+    "t": {
+     "tr": "3D Baskı Plastik Parçalar",
+     "ar": "قطع بلاستيكية للطباعة ثلاثية الأبعاد",
+     "en": "3D-Printed Plastic Parts"
+    },
+    "tags": [
+     "PLA/PETG",
+     "Tolerance",
+     "Prototype"
+    ],
+    "p": {
+     "tr": "Hızlı ve düşük maliyetli prototip ihtiyacı.",
+     "ar": "الحاجة إلى نماذج أولية سريعة ومنخفضة الكلفة.",
+     "en": "Need for fast, low-cost prototypes."
+    },
+    "s": {
+     "tr": "Baskıya uygun geometri, geçme toleransları ve destek gerektirmeyen formlar.",
+     "ar": "هندسة مناسبة للطباعة، تفاوتات تركيب، وأشكال لا تحتاج دعامات.",
+     "en": "Print-friendly geometry, snap-fit tolerances and support-free forms."
+    },
+    "r": {
+     "tr": "İlk baskıda çalışan prototipler.",
+     "ar": "نماذج تعمل من أول طباعة.",
+     "en": "Prototypes that work on the first print."
+    }
+   },
+   {
+    "cat": "soc",
+    "im": "uni1",
+    "ic": "👩‍🏫",
+    "c": "#34D399",
+    "t": {
+     "tr": "Ders & Atölyeler",
+     "ar": "دروس وورش عمل",
+     "en": "Teaching & Workshops"
+    },
+    "tags": [
+     "İÜ-Cerrahpaşa",
+     "SolidWorks",
+     "Office"
+    ],
+    "p": {
+     "tr": "Öğrencilerin sanayiye hazır olmaması.",
+     "ar": "عدم جاهزية الطلاب لسوق الصناعة.",
+     "en": "Students not being industry-ready."
+    },
+    "s": {
+     "tr": "Microsoft Office uygulamaları, yönetim yazılımları ile mühendislik ve analiz programlarının kullanımı; sahada gerçek uygulama ve takım liderliği. Akademik teoriyi mesleki pratikle birleştirerek iş dünyasının ihtiyaçlarına cevap veren ve bilimsel araştırmayı destekleyen bir yaklaşım.",
+     "ar": "تطبيقات استخدام برامج Microsoft Office، وبرامج الإدارة، والبرامج الهندسية وبرامج التحليل؛ إضافة إلى التطبيق العملي على أرض الواقع وقيادة الفريق. جمعٌ ودمجٌ بين النظري الأكاديمي والعملي المهني، بما يخدم سوق العمل ويدعم الأبحاث العلمية.",
+     "en": "Hands-on use of Microsoft Office, management software, and engineering and analysis tools — plus real-world practice and team leadership. A blend of academic theory and professional practice that serves the job market and supports scientific research."
+    },
+    "r": {
+     "tr": "Dersler ve dönem bilgisi, derslerin verildiği üniversitenin resmî ana sayfasında yer alır.",
+     "ar": "تجد المقررات والفصل في الصفحة الرئيسية الخاصة بالجامعة التي تُعطى فيها الدروس.",
+     "en": "Courses and term details are on the official homepage of the university where the classes are taught."
+    },
+    "ln": [
+     [
+      {
+       "tr": "İÜ-Cerrahpaşa resmî sitesi",
+       "ar": "الموقع الرسمي لجامعة إسطنبول-جراح باشا",
+       "en": "IU-Cerrahpaşa official site"
+      },
+      "iucWeb"
+     ]
+    ]
+   }
+  ],
+  "research": [
+   {
+    "ic": "📘",
+    "t": {
+     "tr": "Doktora Tezi (2026)",
+     "ar": "أطروحة الدكتوراه (2026)",
+     "en": "PhD Thesis (2026)"
+    },
+    "d": {
+     "tr": "“İleri Termoplastik Kompozit Malzeme Üretim Atıklarının Geri Kazanımının Malzeme ve Proses Optimizasyonu” — YTÜ.",
+     "ar": "«تحسين المادة والعملية في استرجاع نفايات إنتاج المواد المركّبة الحرارية المتقدمة» — جامعة يلدز التقنية.",
+     "en": "“Material and Process Optimization of Recovering Advanced Thermoplastic Composite Production Waste” — YTU."
+    },
+    "a": [
+     [
+      "YÖK Tez · No 1017875",
+      "yokHome",
+      "1017875"
+     ],
+     [
+      "LinkedIn",
+      "post2"
+     ]
+    ]
+   },
+   {
+    "ic": "📗",
+    "t": {
+     "tr": "Yüksek Lisans Tezi (2019)",
+     "ar": "رسالة الماجستير (2019)",
+     "en": "MSc Thesis (2019)"
+    },
+    "d": {
+     "tr": "“Kompozit Köşe Bağlantılarının Mukavemetinin Arttırılması” — İÜ-Cerrahpaşa. Danışman: Dr. Öğr. Üyesi Lütfi Emir Sakman.",
+     "ar": "«زيادة متانة الوصلات الزاوية في المواد المركّبة» — جامعة إسطنبول-جراح باشا. المشرف: د. لطفي أمير سكمان.",
+     "en": "“Improving the Strength of Composite Corner Joints” — IU-Cerrahpaşa. Advisor: Asst. Prof. Dr. Lütfi Emir Sakman."
+    },
+    "a": [
+     [
+      "YÖK Tez · No 581528",
+      "yokHome",
+      "581528"
+     ]
+    ]
+   },
+   {
+    "ic": "📜",
+    "im": "trophy",
+    "t": {
+     "tr": "Patent — TR2023016392A2",
+     "ar": "براءة اختراع — TR2023016392A2",
+     "en": "Patent — TR2023016392A2"
+    },
+    "d": {
+     "tr": "Kompozit atıklarının geri kazanımına yönelik yöntem ve malzeme.",
+     "ar": "طريقة ومادة لاسترجاع نفايات المواد المركّبة.",
+     "en": "Method and material for recovering composite waste."
+    },
+    "a": []
+   },
+   {
+    "ic": "🏆",
+    "im": "trophy",
+    "t": {
+     "tr": "Ödüller 2025",
+     "ar": "جوائز 2025",
+     "en": "Awards 2025"
+    },
+    "d": {
+     "tr": "RePlast Eurasia 2025 — İnovasyon ve Teknoloji birincilik ödülü · PAGÇEV Geri Dönüşüm İnovasyon ve Teknoloji Ödülü.",
+     "ar": "RePlast Eurasia 2025 — المركز الأول في الابتكار والتكنولوجيا · جائزة PAGÇEV للابتكار في إعادة التدوير.",
+     "en": "RePlast Eurasia 2025 — first prize, Innovation & Technology · PAGÇEV Recycling Innovation & Technology Award."
+    },
+    "a": [
+     [
+      "LinkedIn — RePlast",
+      "post1"
+     ],
+     [
+      "Proje",
+      "project"
+     ]
+    ]
+   },
+   {
+    "ic": "🏛️",
+    "t": {
+     "tr": "TÜBİTAK Projeleri",
+     "ar": "مشاريع TÜBİTAK",
+     "en": "TÜBİTAK Projects"
+    },
+    "d": {
+     "tr": "118C073 — BİDEB 2244 Sanayi Doktora · 122M989 — ARDEB 1001. Yürütücü: Prof. Dr. Ayşegül Akdoğan Eker.",
+     "ar": "118C073 — الدكتوراه الصناعية BİDEB 2244 · 122M989 — ARDEB 1001. المديرة: أ.د. آيشه غول أكدوغان أكر.",
+     "en": "118C073 — BİDEB 2244 Industrial PhD · 122M989 — ARDEB 1001. PI: Prof. Dr. Ayşegül Akdoğan Eker."
+    },
+    "a": [
+     [
+      "Mir Ar-Ge",
+      "mir"
+     ]
+    ]
+   },
+   {
+    "ic": "📝",
+    "wide": 1,
+    "t": {
+     "tr": "Hakemli Makaleler",
+     "ar": "المقالات العلمية المحكّمة",
+     "en": "Peer-Reviewed Articles"
+    },
+    "d": {
+     "tr": "Uluslararası hakemli dergilerde 4 makale — DOI ile doğrulanmış, tek tıkla erişilebilir. Kompozit bağlantılar, cam elyaf ızgara paneller ve termoplastik ROS malzemeler.",
+     "ar": "أربع مقالات في مجلات دولية محكّمة — موثّقة بأرقام DOI وتُفتح بنقرة واحدة. في الوصلات المركّبة، وألواح الشبك من الألياف الزجاجية، ومواد الشرائح العشوائية (ROS) اللدنة حرارياً.",
+     "en": "Four articles in international peer-reviewed journals — DOI-verified and one click away. Composite joints, GFRP grating panels and thermoplastic ROS materials."
+    },
+    "a": [
+     [
+      "ORCID",
+      "orcid"
+     ],
+     [
+      "Google Scholar",
+      "scholar"
+     ]
+    ],
+    "pubs": [
+     {
+      "y": 2025,
+      "t": "Enhancement of the bearing strength of pinned-joint composite materials",
+      "au": "A. Aktaş, T. İşgüzar, M. Doğu, A. Arslan",
+      "j": "Journal of Reinforced Plastics and Composites",
+      "v": "44 (19–20), 1503–1512",
+      "p": "SAGE",
+      "doi": "10.1177/07316844241242888"
+     },
+     {
+      "y": 2025,
+      "t": "Statistical Analysis of Randomly Oriented Strands (ROS) of Thermoplastic Composite Materials",
+      "au": "T. İşgüzar, A. Akdoğan Eker, M. Doğu",
+      "j": "Mechanics of Composite Materials",
+      "v": "61 (2), 425–438",
+      "p": "Springer",
+      "doi": "10.1007/s11029-025-10284-9",
+      "lead": 1
+     },
+     {
+      "y": 2024,
+      "t": "Enhancement of mechanical strength of miter joints in pultruded fiberglass/epoxy composite",
+      "au": "T. İşgüzar, F. Turan, L. E. Sakman",
+      "j": "Materials Testing",
+      "v": "66 (3), 447–458",
+      "p": "De Gruyter",
+      "doi": "10.1515/mt-2023-0346",
+      "lead": 1
+     },
+     {
+      "y": 2023,
+      "t": "Experimental and statistical analysis of flexural behavior of glass fiber reinforced polyester (GFRP) molded grating panels",
+      "au": "F. Turan, T. İşgüzar",
+      "j": "The Journal of The Textile Institute",
+      "v": "114 (8), 1238–1245",
+      "p": "Taylor & Francis",
+      "doi": "10.1080/00405000.2022.2131310"
+     }
+    ]
+   }
+  ],
+  "skills": [
+   {
+    "t": {
+     "tr": "Tasarım & CAD",
+     "ar": "التصميم وCAD",
+     "en": "Design & CAD"
+    },
+    "i": [
+     [
+      "SolidWorks",
+      95
+     ],
+     [
+      "Teknik Resim / Drawings",
+      92
+     ],
+     [
+      "Sheet Metal & Weldments",
+      82
+     ],
+     [
+      "Rendering",
+      78
+     ]
+    ]
+   },
+   {
+    "t": {
+     "tr": "Malzeme & Üretim",
+     "ar": "المواد والتصنيع",
+     "en": "Materials & Manufacturing"
+    },
+    "i": [
+     [
+      "Termoplastik Kompozitler",
+      92
+     ],
+     [
+      "Geri Dönüşüm Prosesleri",
+      90
+     ],
+     [
+      "3D Baskı · PLA / PETG",
+      88
+     ],
+     [
+      "DFM / Prototipleme",
+      86
+     ]
+    ]
+   },
+   {
+    "t": {
+     "tr": "Yönetim & Akademi",
+     "ar": "الإدارة والأكاديميا",
+     "en": "Management & Academia"
+    },
+    "i": [
+     [
+      "Proje & Ekip Yönetimi",
+      90
+     ],
+     [
+      {
+       "tr": "Ekip & Topluluk Yönetimi",
+       "ar": "إدارة الفرق والمجتمعات",
+       "en": "Team & Community Management"
+      },
+      88
+     ],
+     [
+      "Ar-Ge Raporlama · TÜBİTAK",
+      90
+     ],
+     [
+      "Excel · Word · PowerPoint",
+      95
+     ],
+     [
+      "Office Managers Tools",
+      85
+     ],
+     [
+      "Sosyoloji",
+      80
+     ]
+    ]
+   }
+  ],
+  "proofs": [
+   {
+    "img": "grad",
+    "t": {
+     "tr": "Doktora savunması · YTÜ · 2026",
+     "ar": "مناقشة الدكتوراه · جامعة يلدز التقنية · 2026",
+     "en": "PhD defence · YTU · 2026"
+    }
+   },
+   {
+    "img": "id",
+    "t": {
+     "tr": "İÜ-Cerrahpaşa öğretim elemanı kartı",
+     "ar": "بطاقة عضو هيئة التدريس · جامعة إسطنبول-جراح باشا",
+     "en": "IU-Cerrahpaşa lecturer card"
+    }
+   },
+   {
+    "img": "trophy",
+    "t": {
+     "tr": "Patent TR2023016392A2 · PAGÇEV 2025 ödülü",
+     "ar": "براءة الاختراع TR2023016392A2 · كأس PAGÇEV 2025",
+     "en": "Patent TR2023016392A2 · PAGÇEV 2025 award"
+    }
+   },
+   {
+    "i": "🏆",
+    "img": "cupReal",
+    "t": {
+     "tr": "RePlast Eurasia 2025 birincilik",
+     "ar": "المركز الأول RePlast Eurasia 2025",
+     "en": "RePlast Eurasia 2025 first prize"
+    },
+    "u": "post1"
+   },
+   {
+    "vid": "v-drive",
+    "t": {
+     "tr": "B sınıfı sürücü belgesi · direksiyonda",
+     "ar": "رخصة القيادة B · خلف المقود",
+     "en": "Class B licence · behind the wheel"
+    }
+   }
+  ],
+  "gallery": [
+   {
+    "big": 1,
+    "img": "photo"
+   },
+   {
+    "img": "grad",
+    "big": 1,
+    "t": {
+     "tr": "Doktora savunması · YTÜ 2026",
+     "ar": "مناقشة الدكتوراه · يلدز 2026",
+     "en": "PhD defence · YTU 2026"
+    }
+   },
+   {
+    "img": "k1",
+    "t": {
+     "tr": "Mühendis ve yüksek lisans mezunu · 2019",
+     "ar": "مهندسة وخريجة ماجستير 2019",
+     "en": "Engineer & MSc graduate · 2019"
+    }
+   },
+   {
+    "type": "video",
+    "src": "assets/v-patent.mp4",
+    "poster": "assets/p-v-patent.webp",
+    "big": 1,
+    "t": {
+     "tr": "RePlast Eurasia 2025 fuarı · ödüllü ürün",
+     "ar": "معرض RePlast Eurasia 2025 · المنتج الفائز",
+     "en": "RePlast Eurasia 2025 fair · award-winning product"
+    }
+   },
+   {
+    "img": "trophy",
+    "t": {
+     "tr": "PAGÇEV 2025 · birincilik ödülü",
+     "ar": "كأس PAGÇEV 2025 · المركز الأول",
+     "en": "PAGÇEV 2025 · first prize"
+    }
+   },
+   {
+    "img": "mir1",
+    "t": {
+     "tr": "Mir Ar-Ge ekibi",
+     "ar": "فريق Mir Ar-Ge",
+     "en": "The Mir R&D team"
+    }
+   },
+   {
+    "img": "mir2",
+    "t": {
+     "tr": "Mir Ar-Ge · ekip buluşması",
+     "ar": "Mir Ar-Ge · لقاء الفريق",
+     "en": "Mir R&D · team gathering"
+    }
+   },
+   {
+    "type": "video",
+    "src": "assets/v-mir-plant.mp4",
+    "poster": "assets/p-v-mir-plant.webp",
+    "t": {
+     "tr": "Mir Ar-Ge üretim tesisi",
+     "ar": "منشأة الإنتاج في Mir Ar-Ge",
+     "en": "Mir R&D production facility"
+    },
+    "hide": true
+   },
+   {
+    "type": "video",
+    "src": "assets/v-mir-factory.mp4",
+    "poster": "assets/p-v-mir-factory.webp",
+    "t": {
+     "tr": "Mir Ar-Ge atölyesi",
+     "ar": "ورشة Mir Ar-Ge",
+     "en": "Mir R&D workshop"
+    },
+    "hide": false
+   },
+   {
+    "type": "video",
+    "src": "assets/v-mir-pipe.mp4",
+    "poster": "assets/p-v-mir-pipe.webp",
+    "t": {
+     "tr": "Mir Ar-Ge · boru üretim makinesi",
+     "ar": "Mir Ar-Ge · ماكينة تصنيع الأنابيب",
+     "en": "Mir R&D · pipe-making machine"
+    }
+   },
+   {
+    "img": "sm1",
+    "t": {
+     "tr": "Smartest Makina · Ambalaj Fuarı 2019 · TÜYAP",
+     "ar": "Smartest Makina · معرض التغليف 2019 · توياب",
+     "en": "Smartest Makina · Packaging Fair 2019 · TÜYAP"
+    }
+   },
+   {
+    "img": "sm2",
+    "t": {
+     "tr": "Smartest Makina standı · TÜYAP 2019",
+     "ar": "جناح Smartest Makina · توياب 2019",
+     "en": "Smartest Makina booth · TÜYAP 2019"
+    }
+   },
+   {
+    "img": "uni1",
+    "t": {
+     "tr": "Akademik hayattan",
+     "ar": "من الحياة الأكاديمية",
+     "en": "Academic life"
+    }
+   },
+   {
+    "type": "video",
+    "src": "assets/v-drive.mp4",
+    "poster": "assets/p-v-drive.webp",
+    "t": {
+     "tr": "Üniversite yolunda · direksiyonda",
+     "ar": "في الطريق إلى الجامعة · خلف المقود",
+     "en": "On the way to university · behind the wheel"
+    }
+   },
+   {
+    "img": "de",
+    "t": {
+     "tr": "Almanya",
+     "ar": "ألمانيا",
+     "en": "Germany"
+    }
+   },
+   {
+    "img": "oto",
+    "t": {
+     "tr": "Geri kazanılmış kompozitten otomotiv parçası",
+     "ar": "قطعة سيارات من مركّب مُعاد تدويره",
+     "en": "Automotive part from recycled composite"
+    }
+   },
+   {
+    "img": "motor",
+    "t": {
+     "tr": "Motor ve yağ kapağı parçaları",
+     "ar": "قطع غطاء المحرك والزيت",
+     "en": "Engine & oil-cap parts"
+    }
+   }
+  ],
+  "thought": {
+   "quotes": [
+    {
+     "tr": "Bir makineyi anlamak için parçalarına bakarım; bir toplumu anlamak için insanlarına.",
+     "ar": "لأفهم الآلة أنظر إلى أجزائها، ولأفهم المجتمع أنظر إلى ناسه.",
+     "en": "To understand a machine, I study its parts; to understand a society, its people."
+    },
+    {
+     "tr": "Şefkat ve merhamette güneş gibi ol. — Mevlânâ'ya atfedilir",
+     "ar": "كن في الرحمة والشفقة كالشمس. — يُنسب إلى مولانا جلال الدين الرومي",
+     "en": "In compassion and mercy, be like the sun. — attributed to Rumi"
+    },
+    {
+     "tr": "Atık dediğimiz şey çoğu zaman yanlış okunmuş bir değerdir — malzemede de, insanda da.",
+     "ar": "ما نسمّيه نفايةً كثيراً ما يكون قيمةً أُسيءت قراءتها، في المادة وفي الإنسان معاً.",
+     "en": "What we call waste is often value misread — in materials, and in people."
+    },
+    {
+     "tr": "Bir fincan çay, bir raf kitap ve biraz sessizlik: düşüncenin atölyesi.",
+     "ar": "فنجان شاي، ورفّ كتب، وقليل من الصمت: هذه ورشة الفكر.",
+     "en": "A cup of tea, a shelf of books and a little silence — the workshop of thought."
+    },
+    {
+     "tr": "Mühendislik “nasıl?” sorusunu, sosyoloji “kimin için?” sorusunu yanıtlar. Ben ikisini birlikte soruyorum.",
+     "ar": "الهندسة تجيب عن سؤال «كيف؟»، وعلم الاجتماع عن سؤال «لِمن؟». وأنا أطرح السؤالين معاً.",
+     "en": "Engineering answers “how?”; sociology answers “for whom?”. I ask both, together."
+    }
+   ],
+   "pillars": [
+    {
+     "ic": "🧭",
+     "t": {
+      "tr": "Sosyoloji & Kurum Kültürü",
+      "ar": "علم الاجتماع وثقافة المؤسسة",
+      "en": "Sociology & Organisational Culture"
+     },
+     "d": {
+      "tr": "Ekiplerin, kurumların ve toplulukların dinamiklerini okur; yönetimi insan merkezli kurar.",
+      "ar": "تقرأ ديناميكيات الفرق والمؤسسات والمجتمعات، وتبني الإدارة على الإنسان أولاً.",
+      "en": "Reads the dynamics of teams, institutions and communities — and builds management around people."
+     }
+    },
+    {
+     "ic": "✒️",
+     "t": {
+      "tr": "Edebiyat & Şiir",
+      "ar": "الأدب والشعر",
+      "en": "Literature & Poetry"
+     },
+     "d": {
+      "tr": "Aşk şiirlerinin nabzını tutan bir kalem; kelimeyi de bir malzeme gibi işler — güzel def musikisi sanatı çerçevesinde.",
+      "ar": "قلمٌ يجسّ نبض قصائد الحب، ويُشكّل الكلمة كما تُشكَّل المادة، في إطار فن موسيقى الدف الجميل.",
+      "en": "A pen that keeps the pulse of love poetry — shaping words the way one shapes material, within the beautiful art of daf music."
+     }
+    },
+    {
+     "ic": "🕌",
+     "t": {
+      "tr": "Miras & Tasavvuf",
+      "ar": "التراث والتصوف",
+      "en": "Heritage & Sufism"
+     },
+     "d": {
+      "tr": "İslami, Anadolu ve Doğu mirasına derin bir saygı; Türk tasavvufunun ruhundan beslenen bir bakış.",
+      "ar": "احترامٌ عميق للتراث الإسلامي والأناضولي والشرقي، ونظرةٌ تستقي من روح التصوف التركي.",
+      "en": "Deep respect for Islamic, Anatolian and Eastern heritage — a view nourished by the spirit of Turkish Sufism."
+     }
+    },
+    {
+     "ic": "🎨",
+     "t": {
+      "tr": "Sanat & Okuma",
+      "ar": "الفن والقراءة",
+      "en": "Art & Reading"
+     },
+     "d": {
+      "tr": "Kara kalem çizim sanatına ilgi, kütüphane köşelerinde tefekkür ve uzun, derin okumalarda geniş birikim.",
+      "ar": "اهتمامات بفن رسومات قلم الرصاص، وتأملات في زوايا المكتبات، وباعٌ طويل في قراءات طويلة عميقة.",
+      "en": "A love for the art of pencil drawing, reflections in library corners, and a long record of deep, extended reading."
+     }
+    }
+   ],
+   "mosaic": [
+    {
+     "img": "tea",
+     "big": 1,
+     "t": {
+      "tr": "Sessizce düşünmek",
+      "ar": "تفكّرٌ بهدوء",
+      "en": "Thinking, quietly"
+     }
+    },
+    {
+     "img": "lib",
+     "t": {
+      "tr": "Okuma odası",
+      "ar": "غرفة القراءة",
+      "en": "The reading room"
+     }
+    },
+    {
+     "img": "mosque",
+     "t": {
+      "tr": "İslam mirası ve sosyoloji",
+      "ar": "التراث الإسلامي وعلم الاجتماع",
+      "en": "Islamic heritage & sociology"
+     }
+    },
+    {
+     "img": "bench",
+     "t": {
+      "tr": "Tarihî evlere bakarken",
+      "ar": "تتأمّل البيوت التاريخية",
+      "en": "Looking over historic houses"
+     }
+    },
+    {
+     "img": "art1",
+     "t": {
+      "tr": "Kara kalem çizim",
+      "ar": "رسم بقلم الرصاص",
+      "en": "Pencil drawing"
+     }
+    },
+    {
+     "img": "art2",
+     "t": {
+      "tr": "Çizim",
+      "ar": "رسم",
+      "en": "Drawing"
+     }
+    },
+    {
+     "img": "sun1",
+     "t": {
+      "tr": "Güneş gibi · sanayide",
+      "ar": "كالشمس · في الصناعة",
+      "en": "Like the sun · in industry"
+     }
+    },
+    {
+     "img": "sunB",
+     "t": {
+      "tr": "Güneş gibi · toplumda",
+      "ar": "كالشمس · في المجتمع",
+      "en": "Like the sun · in society"
+     }
+    },
+    {
+     "img": "sun2",
+     "t": {
+      "tr": "Güneş gibi · dünyanın her yerinde",
+      "ar": "كالشمس · في أرجاء الدنيا",
+      "en": "Like the sun · everywhere"
+     }
+    },
+    {
+     "img": "sunset",
+     "big": 1,
+     "t": {
+      "tr": "Gün batımında tefekkür",
+      "ar": "تأمّلٌ عند الغروب",
+      "en": "Reflection at sunset"
+     }
+    }
+   ],
+   "poem": {
+    "v": "v-poem",
+    "poster": "poem",
+    "t": {
+     "tr": "Aşk Şiirlerinin Nabzı — Türk Tasavvufunun Ruhu",
+     "ar": "نبض قصائد الحب — روح التصوف التركي",
+     "en": "The Pulse of Love Poems — The Spirit of Turkish Sufism"
+    },
+    "d": {
+     "tr": "Tuğçe İşgüzar'ın şiir, musiki ve tasavvuf seçkisi: kelimenin, ruhun ve mirasın buluştuğu bir an.",
+     "ar": "مختارات شعرية موسيقية وصوفية من توغتشه إيشغوزار: لحظة يلتقي فيها الكلام بالروح والتراث.",
+     "en": "A poetic, musical and Sufi selection by Tuğçe İşgüzar — where word, spirit and heritage meet."
+    }
+   }
+  },
+  "services": [
+   {
+    "ic": "♻️",
+    "c": "#38D9C8",
+    "t": {
+     "tr": "Kompozit & Geri Dönüşüm Danışmanlığı",
+     "ar": "استشارات المواد المركّبة وإعادة التدوير",
+     "en": "Composites & Recycling Consulting"
+    },
+    "d": {
+     "tr": "Üretim atıklarınızı maliyetten değere dönüştürecek malzeme ve proses yaklaşımı.",
+     "ar": "منهج مادة وعملية يحوّل نفايات إنتاجك من كلفة إلى قيمة.",
+     "en": "A material-and-process approach that turns your production waste from cost into value."
+    }
+   },
+   {
+    "ic": "⚙️",
+    "c": "#FF7A59",
+    "t": {
+     "tr": "SolidWorks Makine Tasarımı",
+     "ar": "تصميم ماكينات على SolidWorks",
+     "en": "SolidWorks Machine Design"
+    },
+    "d": {
+     "tr": "Fikirden montaja: 3D model, BOM ve üretim resimleri.",
+     "ar": "من الفكرة إلى التجميع: نموذج 3D وقائمة مواد ورسومات إنتاج.",
+     "en": "Idea to assembly: 3D model, BOM and production drawings."
+    }
+   },
+   {
+    "ic": "🖨️",
+    "c": "#A78BFA",
+    "t": {
+     "tr": "3D Baskı İçin Parça Tasarımı",
+     "ar": "تصميم قطع للطباعة ثلاثية الأبعاد",
+     "en": "Design for 3D Printing"
+    },
+    "d": {
+     "tr": "İlk baskıda çalışan plastik parçalar ve prototipler.",
+     "ar": "قطع بلاستيكية ونماذج أولية تعمل من أول طباعة.",
+     "en": "Plastic parts and prototypes that work on the first print."
+    }
+   },
+   {
+    "ic": "🏛️",
+    "c": "#F4C95D",
+    "t": {
+     "tr": "TÜBİTAK & Ar-Ge Proje Danışmanlığı",
+     "ar": "استشارات مشاريع TÜBİTAK والبحث والتطوير",
+     "en": "TÜBİTAK & R&D Project Consulting"
+    },
+    "d": {
+     "tr": "2244, 1001 ve sanayi projelerinde başvurudan raporlamaya rehberlik.",
+     "ar": "توجيه من التقديم حتى التقارير في مشاريع 2244 و1001 والمشاريع الصناعية.",
+     "en": "Guidance from application to reporting on 2244, 1001 and industry projects."
+    }
+   },
+   {
+    "ic": "👩‍🏫",
+    "c": "#60A5FA",
+    "t": {
+     "tr": "Eğitim & Atölye",
+     "ar": "تدريب وورش عمل",
+     "en": "Training & Workshops"
+    },
+    "d": {
+     "tr": "SolidWorks eğitimleri · yönetim araçları ve Office programları kursları · mekanik parça tasarımı ve analizi · metal ve kompozit malzeme mühendisliği kavramları · A'dan Z'ye eksiksiz mekanik tasarım projesi atölyeleri · sahada ekip yönetimi programları · makine, kompozit, tasarım mühendisliği ve sosyoloji alanlarında akademik ve mesleki ders rehberliği.",
+     "ar": "دورات في SolidWorks · دورات في أدوات الإدارة وبرامج Office · تدريب في تصميم القطع الميكانيكية وتحليلها · دورات ومفاهيم في هندسة المعادن والمواد المركّبة · ورشات لبدء مشاريع التصميم الميكانيكي الكامل وإنهائها من الألف إلى الياء · برامج إدارة فرق العمل في الميدان · توجيه المحاضرات الأكاديمية والمهنية في الهندسة الميكانيكية وهندسة المواد المركّبة وهندسة التصاميم وعلم الاجتماع.",
+     "en": "SolidWorks training · management-tool and Office courses · mechanical part design & analysis · metals and composite-materials engineering concepts · A-to-Z workshops that take a complete mechanical design project from kick-off to delivery · field team-management programmes · academic and professional lecture guidance in mechanical, composite and design engineering, and sociology."
+    }
+   },
+   {
+    "ic": "🎤",
+    "c": "#34D399",
+    "t": {
+     "tr": "Konuşma & Jüri",
+     "ar": "محاضرات وتحكيم",
+     "en": "Talks & Jury"
+    },
+    "d": {
+     "tr": "Üniversite–sanayi iş birliği, makine mühendisliği ve kompozit malzemeler, sürdürülebilir malzemeler ile sahada ve akademide kadın mühendisler üzerine ilham veren konuşmalar; proje ve yarışma jürilerinde değerlendirme.",
+     "ar": "محاضرات ملهمة عن الشراكة بين الجامعة والصناعة، والهندسة الميكانيكية والمواد المركّبة، والمواد المستدامة، والمهندسات في الميدان وفي المجال الأكاديمي؛ مع التحكيم في لجان المشاريع والمسابقات.",
+     "en": "Inspiring talks on university–industry collaboration, mechanical engineering and composite materials, sustainable materials, and women engineers in the field and in academia — plus project and competition juries."
+    }
+   }
+  ]
+ },
+ "settings": {
+  "showPhone": false,
+  "showEmail": true,
+  "showWA": true,
+  "showIdCard": true,
+  "showCV": true,
+  "fSend": false,
+  "fMail": false,
+  "fWA": true,
+  "hideSec": {
+   "contact": false
+  },
+  "hideLink": {
+   "mirWeb": false,
+   "smartmak": false
+  },
+  "admins": [],
+  "gh": {
+   "owner": "YasirOmerAlparslan93",
+   "repo": "tugce-portfolio",
+   "branch": "main"
+  }
+ },
+ "updated": "2026-12-06T05:49:07.523Z"
+}
